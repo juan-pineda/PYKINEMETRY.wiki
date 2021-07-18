@@ -1,7 +1,7 @@
-# Wiki
+**Wiki**
 * Home
 
-# Getting started 
+**Getting started**
 * Installing Pykinemetry
 * Getting the data
 * Using the simulations
