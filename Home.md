@@ -1,3 +1,3 @@
-Welcome to the PYKINEMETRY wiki!
+# PYKINEMETRY
 
 This software is made to help galaxy simulations
